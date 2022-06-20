@@ -69,3 +69,17 @@ If you choose so, all the types,items,tags and attributes will be saved in to a 
 This content will be read by the software back in when you open it next time for you to keep using the application flawlessly.
 
 
+# EXTERNAL DEPENDENCIES
+
+* [JavaFX Base](https://openjfx.io/javadoc/12/javafx.base/module-summary.html)<br><br>
+* [JavaFX Controls](https://mvnrepository.com/artifact/org.openjfx/javafx-controls)<br><br>
+* [JavaFX FXML](https://mvnrepository.com/artifact/org.openjfx/javafx-fxml)<br><br>
+* [JavaFX Graphics](https://mvnrepository.com/artifact/org.openjfx/javafx-graphics)<br><br>
+* [JavaFX Media](https://mvnrepository.com/artifact/org.openjfx/javafx-media)<br><br>
+* [JavaFX Web](https://mvnrepository.com/artifact/org.openjfx/javafx-web)<br><br>
+* [OpenTest4J](https://github.com/ota4j-team/opentest4j)<br><br>
+* [APIGuardian](https://mvnrepository.com/artifact/org.apiguardian/apiguardian-api)<br><br>
+* [JUnit Jupiter API](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api)<br><br>
+* [JUnit Platform Commons](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-commons)<br><br>
+* [JUnit Platform Engine](https://mvnrepository.com/artifact/org.junit.platform/junit-platform-engine)<br><br>
+* [JUnit Jupiter Engine](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-engine)<br><br>
