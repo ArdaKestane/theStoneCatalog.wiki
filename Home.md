@@ -59,14 +59,19 @@ If you encounter any issues during the additon, editing or deleting process, you
 <br>
 You can see a magnifying glass icon on the top right side. That button opens up a new pane that allows you to search the TreeView for an object.<br>
 Searching method can work partially and it is not case sensitive for better results. <br>
-You can also filter the TreeView with the Selection Box on the right side of the search area.
+You can also filter the TreeView with the Selection Box on the right side of the search area. <br>
 
 
 ***
 ## Saving to Files
 If you try to exit the application you will be welcomed by a confirmation alert that asks you if you want to save the changes that you have made.<br>
 If you choose so, all the types,items,tags and attributes will be saved in to a file. <br>
-This content will be read by the software back in when you open it next time for you to keep using the application flawlessly.
+This content will be read by the software back in when you open it next time for you to keep using the application flawlessly. <br>
+
+
+***
+## PRINTING AND EXPORTING
+When you select an item from the treeView on the left side of the screen, you will see two buttons on the right side for exporting the selected item as HTML and printing the item as PDF.
 
 
 # EXTERNAL DEPENDENCIES
